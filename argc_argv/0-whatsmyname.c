@@ -9,6 +9,6 @@
  */
 int main(int argc __attribute__((unused)), char *argv[])
 {
-0-whatsmyname.cprintf("%s\n", argv[0]);
-0-whatsmyname.creturn (0);
+    printf("%s\n", argv[0]);
+    return (0);
 }
