@@ -26,6 +26,7 @@ typedef struct list_s
 | `1-list_len.c` | `size_t list_len(const list_t *h);` returns the number of elements in a list |
 | `2-add_node.c` | `list_t *add_node(list_t **head, const char *str);` adds a new node (with a duplicated string) at the beginning of a list |
 | `3-add_node_end.c` | `list_t *add_node_end(list_t **head, const char *str);` adds a new node (with a duplicated string) at the end of a list |
+| `4-free_list.c` | `void free_list(list_t *head);` frees a list, including the duplicated string of each node |
 
 ## Task 0: print_list
 
