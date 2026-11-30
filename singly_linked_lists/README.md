@@ -24,6 +24,7 @@ typedef struct list_s
 | `lists.h` | Header file with the `list_t` structure and function prototypes |
 | `0-print_list.c` | `size_t print_list(const list_t *h);` prints all the elements of a list and returns the number of nodes |
 | `1-list_len.c` | `size_t list_len(const list_t *h);` returns the number of elements in a list |
+| `2-add_node.c` | `list_t *add_node(list_t **head, const char *str);` adds a new node (with a duplicated string) at the beginning of a list |
 
 ## Task 0: print_list
 
